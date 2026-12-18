@@ -19,6 +19,23 @@
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.css?v=bb0772e9a90f">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","@id":"https://zhuopie.github.io/#person","name":"Zhuopai Li","alternateName":"李卓派","url":"https://zhuopie.github.io/","jobTitle":"Assistant Professor","email":"mailto:zpli@szu.edu.cn","affiliation":{"@type":"CollegeOrUniversity","name":"Shenzhen University","department":{"@type":"Organization","name":"College of Economics"}},"sameAs":["https://eco.szu.edu.cn/info/1033/5949.htm"],"knowsAbout":["Applied Microeconomic Theory","Digital Economy","Platform Economics"]}</script>
+  <style>
+    .conferences .conference-group { margin-top: 20px; }
+    .conferences .conference-group-title { margin-bottom: 5px; }
+    .conference-list { list-style: none; margin: 0; padding: 0; }
+    .conference-row { display: grid; grid-template-columns: 108px minmax(0, 1fr); gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--rule); font-size: 14px; line-height: 1.5; break-inside: avoid; }
+    .conference-row time, .conference-meta { color: var(--muted); font-size: 13px; }
+    .conference-row time { font-variant-numeric: tabular-nums; }
+    .conference-title { font-weight: 600; }
+    .conference-meta::before { content: " · "; white-space: pre; }
+    .conference-honor { font-weight: 600; color: var(--ink); }
+    .conference-papers { color: var(--muted); font-size: 13px; margin-top: 7px; }
+    .conference-papers summary { cursor: pointer; }
+    .conference-papers ul { margin: 6px 0 0; }
+    @media (max-width: 620px) {
+      .conference-row { grid-template-columns: 90px minmax(0, 1fr); gap: 8px; }
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -120,128 +137,34 @@
         <div class="section-heading"><h2 id="conferences">Selected Conferences</h2></div>
         <section class="conference-group" aria-labelledby="international-conferences">
           <h3 class="conference-group-title" id="international-conferences">International Conferences</h3>
-          <ol class="publication-list">
-          <li class="publication">
-            <span class="publication-year">2027</span>
-            <div>
-              <p class="conference-location"><strong>Guangzhou, China</strong> · Guangzhou Baiyun International Convention Center</p>
-              <p class="conference-date">9–10 January 2027 · <strong>Upcoming; abstract accepted for presentation</strong></p>
-              <h4 class="conference-name"><a href="https://www.cb.cityu.edu.hk/dao/ascihk2027/">Association for Supply Chain Innovation (ASCI) Conference</a></h4>
-              <p class="authors">Paper: <cite>Traffic Supply and Allocation in Platform Ecosystems</cite></p>
-            </div>
-          </li>
-          <li class="publication">
-            <span class="publication-year">2026</span>
-            <div>
-              <p class="conference-location"><strong>Xiamen, China</strong> · Xiamen University</p>
-              <p class="conference-date">11–13 December 2026 · <strong>Upcoming; paper accepted for presentation</strong></p>
-              <h4 class="conference-name"><a href="https://conf.xmu.edu.cn/conf2026/APIOC/">Asia-Pacific Industrial Organization Conference (APIOC)</a></h4>
-              <p class="authors">Paper: <cite>Traffic Supply and Allocation in Platform Ecosystems</cite></p>
-            </div>
-          </li>
-          <li class="publication">
-            <span class="publication-year">2025</span>
-            <div>
-              <p class="conference-location"><strong>Brisbane, Australia</strong> · The University of Queensland</p>
-              <p class="conference-date">12–14 December 2025</p>
-              <h4 class="conference-name"><a href="https://apios.org.au/apioc-2025/">Asia-Pacific Industrial Organisation Conference (APIOC)</a></h4>
-              <p class="authors">Paper: <cite>Strategic Exclusivity in Two-Sided Markets: Supplier Incentives and Welfare Effects</cite></p>
-            </div>
-          </li>
+          <ol class="conference-list">
+            <li class="conference-row"><time datetime="2027-01-09">9–10 Jan 2027</time><div><span class="conference-title"><a href="https://www.cb.cityu.edu.hk/dao/ascihk2027/">Association for Supply Chain Innovation (ASCI) Conference</a></span><span class="conference-meta">Guangzhou · Baiyun International Convention Center</span></div></li>
+            <li class="conference-row"><time datetime="2026-12-11">11–13 Dec 2026</time><div><span class="conference-title"><a href="https://conf.xmu.edu.cn/conf2026/APIOC/">Asia-Pacific Industrial Organization Conference (APIOC)</a></span><span class="conference-meta">Xiamen · Xiamen University</span></div></li>
+            <li class="conference-row"><time datetime="2025-12-12">12–14 Dec 2025</time><div><span class="conference-title"><a href="https://apios.org.au/apioc-2025/">Asia-Pacific Industrial Organisation Conference (APIOC)</a></span><span class="conference-meta">Brisbane · University of Queensland</span></div></li>
           </ol>
+          <details class="conference-papers">
+            <summary>Presentation details</summary>
+            <ul>
+              <li><strong>ASCI 2027 (abstract accepted for presentation)</strong> · <cite>Traffic Supply and Allocation in Platform Ecosystems</cite></li>
+              <li><strong>APIOC 2026 (paper accepted for presentation)</strong> · <cite>Traffic Supply and Allocation in Platform Ecosystems</cite></li>
+              <li><strong>APIOC 2025</strong> · <cite>Strategic Exclusivity in Two-Sided Markets: Supplier Incentives and Welfare Effects</cite></li>
+            </ul>
+          </details>
         </section>
         <section class="conference-group" aria-labelledby="domestic-conferences">
           <h3 class="conference-group-title" id="domestic-conferences">Domestic Conferences</h3>
-          <ol class="publication-list">
-          <li class="publication">
-            <span class="publication-year">2026</span>
-            <div>
-              <p class="conference-location"><strong>Guangzhou, China</strong> · Jinan University, School of Economics</p>
-              <p class="conference-date"><time datetime="2026-12-26">26 December 2026</time></p>
-              <h4 class="conference-name" lang="zh-Hans">第三届中观经济与发展政策前沿论坛</h4>
-            </div>
-          </li>
-          <li class="publication">
-            <span class="publication-year">2026</span>
-            <div>
-              <p class="conference-location"><strong>Jinan, China</strong> · Shandong University, Central Campus</p>
-              <p class="conference-date">6 December 2026</p>
-              <h4 class="conference-name" lang="zh-Hans">第七届中国微观经济理论论坛</h4>
-            </div>
-          </li>
-          <li class="publication">
-            <span class="publication-year">2026</span>
-            <div>
-              <p class="conference-location"><strong>Guangzhou, China</strong> · Sun Yat-sen University, South Campus</p>
-              <p class="conference-date">27–28 November 2026</p>
-              <h4 class="conference-name" lang="zh-Hans">2026年粤港澳大湾区学术研讨会（主会场）</h4>
-            </div>
-          </li>
-          <li class="publication">
-            <span class="publication-year">2026</span>
-            <div>
-              <p class="conference-location"><strong>Guangzhou, China</strong> · South China Normal University, University Town Campus</p>
-              <p class="conference-date">21 November 2026</p>
-              <h4 class="conference-name" lang="zh-Hans">2026年粤港澳大湾区经济学者论坛</h4>
-            </div>
-          </li>
-          <li class="publication">
-            <span class="publication-year">2026</span>
-            <div>
-              <p class="conference-location"><strong>Chengdu, China</strong> · University of Electronic Science and Technology of China, School of Management and Economics</p>
-              <p class="conference-date">6–8 November 2026</p>
-              <h4 class="conference-name" lang="zh-Hans">中国数字经济与管理学术会议暨中国信息经济学会第38届年会</h4>
-              <p class="conference-award">Outstanding Paper Award <span lang="zh-Hans">（优秀会议论文奖）</span></p>
-            </div>
-          </li>
-          <li class="publication">
-            <span class="publication-year">2025</span>
-            <div>
-              <p class="conference-location"><strong>Zhuhai, China</strong> · Sun Yat-sen University, International School of Business &amp; Finance</p>
-              <p class="conference-date">29–30 November 2025</p>
-              <h4 class="conference-name" lang="zh-Hans">第二届中国双向直接投资论坛</h4>
-            </div>
-          </li>
-          <li class="publication">
-            <span class="publication-year">2023</span>
-            <div>
-              <p class="conference-location"><strong>Shenzhen, China</strong> · Shenzhen University, China Center for Special Economic Zone Research</p>
-              <p class="conference-date">11 November 2023</p>
-              <h4 class="conference-name" lang="zh-Hans">广东经济学会中青年委员会学术论坛2023年秋季季会</h4>
-            </div>
-          </li>
-          <li class="publication">
-            <span class="publication-year">2021</span>
-            <div>
-              <p class="conference-location"><strong>Hangzhou, China</strong> · Zhejiang University, School of Economics</p>
-              <p class="conference-date">30–31 October 2021 · Hybrid conference</p>
-              <h4 class="conference-name" lang="zh-Hans">中国世界经济学会年会暨中青年论坛</h4>
-            </div>
-          </li>
-          <li class="publication">
-            <span class="publication-year">2021</span>
-            <div>
-              <p class="conference-location"><strong>Online</strong> · Hosted by Central University of Finance and Economics (Beijing, China)</p>
-              <p class="conference-date">24 October 2021</p>
-              <h4 class="conference-name" lang="zh-Hans">第三届中国微观经济理论论坛</h4>
-            </div>
-          </li>
-          <li class="publication">
-            <span class="publication-year">2021</span>
-            <div>
-              <p class="conference-location"><strong>Zhuhai, China</strong> · Sun Yat-sen University, International School of Business &amp; Finance</p>
-              <p class="conference-date">16–17 October 2021</p>
-              <h4 class="conference-name" lang="zh-Hans">中国世界经济学会第十届国际投资论坛</h4>
-            </div>
-          </li>
-          <li class="publication">
-            <span class="publication-year">2020</span>
-            <div>
-              <p class="conference-location"><strong>Shanghai, China</strong> · Fudan University, School of Management</p>
-              <p class="conference-date">13 December 2020</p>
-              <h4 class="conference-name" lang="zh-Hans">复旦大学博士生学术论坛管理学分论坛</h4>
-            </div>
-          </li>
+          <ol class="conference-list">
+            <li class="conference-row"><time datetime="2026-12-26">26 Dec 2026</time><div><span class="conference-title" lang="zh-Hans">第三届中观经济与发展政策前沿论坛</span><span class="conference-meta" lang="zh-Hans">广州 · 暨南大学经济学院</span></div></li>
+            <li class="conference-row"><time datetime="2026-12-06">6 Dec 2026</time><div><span class="conference-title" lang="zh-Hans">第七届中国微观经济理论论坛</span><span class="conference-meta" lang="zh-Hans">济南 · 山东大学中心校区</span></div></li>
+            <li class="conference-row"><time datetime="2026-11-27">27–28 Nov 2026</time><div><span class="conference-title" lang="zh-Hans">2026年粤港澳大湾区学术研讨会（主会场）</span><span class="conference-meta" lang="zh-Hans">广州 · 中山大学南校园</span></div></li>
+            <li class="conference-row"><time datetime="2026-11-21">21 Nov 2026</time><div><span class="conference-title" lang="zh-Hans">2026年粤港澳大湾区经济学者论坛</span><span class="conference-meta" lang="zh-Hans">广州 · 华南师范大学大学城校区</span></div></li>
+            <li class="conference-row"><time datetime="2026-11-06">6–8 Nov 2026</time><div><span class="conference-title" lang="zh-Hans">中国数字经济与管理学术会议暨中国信息经济学会第38届年会</span><span class="conference-meta" lang="zh-Hans">成都 · 电子科技大学经济与管理学院</span><span class="conference-meta conference-honor" lang="zh-Hans">优秀会议论文奖</span></div></li>
+            <li class="conference-row"><time datetime="2025-11-29">29–30 Nov 2025</time><div><span class="conference-title" lang="zh-Hans">第二届中国双向直接投资论坛</span><span class="conference-meta" lang="zh-Hans">珠海 · 中山大学国际金融学院</span></div></li>
+            <li class="conference-row"><time datetime="2023-11-11">11 Nov 2023</time><div><span class="conference-title" lang="zh-Hans">广东经济学会中青年委员会学术论坛2023年秋季季会</span><span class="conference-meta" lang="zh-Hans">深圳 · 深圳大学中国经济特区研究中心</span></div></li>
+            <li class="conference-row"><time datetime="2021-10-30">30–31 Oct 2021</time><div><span class="conference-title" lang="zh-Hans">中国世界经济学会年会暨中青年论坛</span><span class="conference-meta" lang="zh-Hans">杭州 · 浙江大学经济学院（线上线下）</span></div></li>
+            <li class="conference-row"><time datetime="2021-10-24">24 Oct 2021</time><div><span class="conference-title" lang="zh-Hans">第三届中国微观经济理论论坛</span><span class="conference-meta" lang="zh-Hans">线上 · 中央财经大学</span></div></li>
+            <li class="conference-row"><time datetime="2021-10-16">16–17 Oct 2021</time><div><span class="conference-title" lang="zh-Hans">中国世界经济学会第十届国际投资论坛</span><span class="conference-meta" lang="zh-Hans">珠海 · 中山大学国际金融学院</span></div></li>
+            <li class="conference-row"><time datetime="2020-12-13">13 Dec 2020</time><div><span class="conference-title" lang="zh-Hans">复旦大学博士生学术论坛管理学分论坛</span><span class="conference-meta" lang="zh-Hans">上海 · 复旦大学管理学院</span></div></li>
           </ol>
         </section>
       </section>
