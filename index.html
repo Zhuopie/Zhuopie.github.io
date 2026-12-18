@@ -19,6 +19,18 @@
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/style.css?v=fde1318645f8">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","@id":"https://zhuopie.github.io/#person","name":"Zhuopai Li","alternateName":"李卓派","url":"https://zhuopie.github.io/","jobTitle":"Assistant Professor","email":"mailto:zpli@szu.edu.cn","affiliation":{"@type":"CollegeOrUniversity","name":"Shenzhen University","department":{"@type":"Organization","name":"College of Economics"}},"sameAs":["https://eco.szu.edu.cn/info/1033/5949.htm"],"knowsAbout":["Applied Microeconomic Theory","Digital Economy","Platform Economics"]}</script>
+  <style>
+    .campus-section .campus-layout { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: start; gap: 22px; }
+    .campus-layout figure { margin: 0; }
+    .campus-layout img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }
+    .campus-layout figcaption { color: var(--muted); font-size: 12px; margin-top: 5px; }
+    .campus-info p { margin: 0 0 10px; font-size: 15px; }
+    .campus-map { margin: 9px 0; }
+    .campus-map summary { cursor: pointer; font-weight: 600; font-size: 14px; }
+    .campus-map iframe { display: block; width: 100%; height: 300px; margin-top: 9px; border: 1px solid var(--rule); }
+    .campus-links { gap: 2px 15px; }
+    @media (max-width: 620px) { .campus-section .campus-layout { grid-template-columns: 1fr; gap: 12px; } }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -37,11 +49,33 @@
           <div class="intro-links" aria-label="Contact and profile">
             <a href="mailto:zpli@szu.edu.cn">zpli@szu.edu.cn</a>
             <a href="https://eco.szu.edu.cn/info/1033/5949.htm">University profile</a>
-            <a href="/photos/"><span lang="zh-Hans">照片集</span> / Photo Gallery</a>
+            <a href="/photos/">Photo Gallery</a>
           </div>
         </div>
         <div class="portrait-frame">
           <img src="/assets/images/zhuopai-li.jpg" width="1279" height="1706" alt="Zhuopai Li outdoors by the waterfront." fetchpriority="high">
+        </div>
+      </section>
+      <section class="education-section campus-section" aria-labelledby="campus">
+        <h2 id="campus">Shenzhen University · Lihu Campus</h2>
+        <div class="campus-layout">
+          <figure>
+            <img src="/assets/images/szu-lihu-campus.webp" width="798" height="600" loading="lazy" decoding="async" alt="Aerial view of Shenzhen University’s Lihu Campus at dusk">
+            <figcaption>Lihu Campus, 2019. Photo: <a href="https://commons.wikimedia.org/wiki/File:Arial_Night_View_of_SZU_Xili_Campus.jpg">Sparktour</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a> · Resized</figcaption>
+          </figure>
+          <div class="campus-info">
+            <p>College of Economics · Mingde Building<br>1066 Xueyuan Avenue, Nanshan, Shenzhen</p>
+            <details class="campus-map" id="campus-map">
+              <summary>Interactive map</summary>
+              <div id="campus-map-frame"></div>
+              <noscript><p><a href="https://www.amap.com/place/B0FFFTROX1">View the campus on Amap</a>.</p></noscript>
+            </details>
+            <div class="intro-links campus-links">
+              <a href="https://www.amap.com/place/B0FFFTROX1">Open in Amap</a>
+              <a href="https://lihu.szu.edu.cn/info/1021/1031.htm">Official campus map</a>
+              <a href="https://lihu.szu.edu.cn/zjly/xyfg.htm">Campus gallery</a>
+            </div>
+          </div>
         </div>
       </section>
       <section class="education-section" aria-labelledby="education">
@@ -56,7 +90,7 @@
         <h2 id="research-experience">Research Experience</h2>
         <dl class="education-list">
           <div>
-            <dt>Shenzhen Research Institute, The Chinese University of Hong Kong<br><span lang="zh-Hans" style="font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', sans-serif;">香港中文大学深圳研究院</span></dt>
+            <dt>Shenzhen Research Institute, The Chinese University of Hong Kong</dt>
             <dd>Research Assistant <span><time datetime="2025-10">Oct 2025</time>–<time datetime="2026-02">Feb 2026</time></span></dd>
           </div>
         </dl>
@@ -64,9 +98,9 @@
       <section class="education-section" aria-labelledby="teaching">
         <h2 id="teaching">Teaching</h2>
         <dl class="education-list">
-          <div><dt>Microeconomics <span lang="zh-Hans">微观经济学</span></dt><dd>Undergraduate <span>Spring 2027</span></dd></div>
-          <div><dt>Information Economics <span lang="zh-Hans">信息经济学</span></dt><dd>Undergraduate <span>Fall 2026</span></dd></div>
-          <div><dt>Advanced Macroeconomics <span lang="zh-Hans">高级宏观经济学</span></dt><dd>Doctoral <span>Fall 2026</span></dd></div>
+          <div><dt>Microeconomics</dt><dd>Undergraduate <span>Spring 2027</span></dd></div>
+          <div><dt>Information Economics</dt><dd>Undergraduate <span>Fall 2026</span></dd></div>
+          <div><dt>Advanced Macroeconomics</dt><dd>Doctoral <span>Fall 2026</span></dd></div>
         </dl>
       </section>
     </main>
@@ -75,5 +109,17 @@
       <a href="mailto:zpli@szu.edu.cn">zpli@szu.edu.cn</a>
     </footer>
   </div>
+  <script>
+    const campusMap = document.getElementById('campus-map');
+    const mapFrame = document.getElementById('campus-map-frame');
+    campusMap.addEventListener('toggle', () => {
+      if (!campusMap.open || mapFrame.firstElementChild) return;
+      const iframe = document.createElement('iframe');
+      iframe.title = 'Interactive map of Shenzhen University Lihu Campus';
+      iframe.referrerPolicy = 'strict-origin-when-cross-origin';
+      iframe.src = 'https://www.amap.com/ssr/embed/place?id=B0FFFTROX1&lng=113.992239&lat=22.598417&zoom=15&platform=pc&src=zhuopie.github.io';
+      mapFrame.append(iframe);
+    });
+  </script>
 </body>
 </html>
